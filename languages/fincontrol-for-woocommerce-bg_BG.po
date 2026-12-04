@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Fincontrol for WooCommerce 1.0.0\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Click \"Approve\". WooCommerce creates a read-only key - with it nothing in your store can be changed."
+msgstr "Натиснете „Approve“. WooCommerce създава ключ само за четене - с него нищо в магазина не може да се промени."
+
+msgid "Click the button below and log in to Fincontrol (or create an account)."
+msgstr "Натиснете бутона по-долу и влезте във Fincontrol (или създайте акаунт)."
+
+msgid "Connect"
+msgstr "Свържи"
+
+msgid "Connect to Fincontrol"
+msgstr "Свържи с Fincontrol"
+
+msgid "Create one"
+msgstr "Създайте"
+
+msgid "Fincontrol accounting"
+msgstr "Счетоводство с Fincontrol"
+
+msgid "Fincontrol is accounting software for Bulgarian companies. Once your store is connected, every night it takes the paid orders and books them on its own:"
+msgstr "Fincontrol е счетоводна програма за български фирми. След като свържете магазина, всяка нощ тя взима платените поръчки и ги осчетоводява сама:"
+
+msgid "How to connect"
+msgstr "Как се свързва"
+
+msgid "In \"Connected shop\", click \"Connect\" - your store opens and asks for permission."
+msgstr "В „Свързан магазин“ натиснете „Свържи“ - отваря се магазинът ви и иска разрешение."
+
+msgid "No account yet?"
+msgstr "Нямате акаунт?"
+
+msgid "The \"Connected shop\" add-on starts at 9 EUR per month, on top of a Fincontrol plan."
+msgstr "Добавката „Свързан магазин“ е от 9 € на месец, към план във Fincontrol."
+
+msgid "To disconnect, delete the key \"Fincontrol\" in WooCommerce - Settings - Advanced - REST API, or remove the connection in Fincontrol."
+msgstr "За да прекъснете връзката, изтрийте ключа „Fincontrol“ в WooCommerce - Settings - Advanced - REST API или премахнете връзката във Fincontrol."
+
+msgid "Your store does not use HTTPS. The connection works only over HTTPS - please enable it first."
+msgstr "Магазинът ви не използва HTTPS. Връзката работи само през HTTPS - първо го включете."
+
+msgid "a credit note for every refund;"
+msgstr "кредитно известие за всяко връщане;"
+
+msgid "an invoice for every paid order, with the order number;"
+msgstr "фактура за всяка платена поръчка, с номера на поръчката;"
+
+msgid "payment fees and payouts to your bank, without double entries when you upload the bank statement;"
+msgstr "таксите на платежната система и изплащанията към банката, без двойно записване при качване на извлечението;"
+
+msgid "the sales go into your VAT ledgers (if you are VAT registered) and into the monthly audit file for the NRA."
+msgstr "продажбите влизат в дневниците по ЗДДС (ако сте регистрирани) и в месечния одиторски файл за НАП."
+
